@@ -1,0 +1,10 @@
+[
+    { "district": "पुणे", "rainfall_mm": 1200, "month": "जुलै" },
+    { "district": "सातारा", "rainfall_mm": 950, "month": "जुलै" },
+    { "district": "नाशिक", "rainfall_mm": 800, "month": "जुलै" },
+    { "district": "कोल्हापूर", "rainfall_mm": 1500, "month": "जुलै" },
+    { "district": "सोलापूर", "rainfall_mm": 400, "month": "जुलै" },
+    { "district": "नागपूर", "rainfall_mm": 1100, "month": "जुलै" },
+    { "district": "अमरावती", "rainfall_mm": 850, "month": "जुलै" },
+    { "district": "औरंगाबाद", "rainfall_mm": 600, "month": "जुलै" }
+]

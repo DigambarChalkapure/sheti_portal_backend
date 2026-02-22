@@ -1,0 +1,42 @@
+[
+    {
+        "name": "धान (भात)",
+        "duration": "१२०-१५० दिवस",
+        "water": "जास्त पाणी आवश्यक (भरपूर पाऊस)",
+        "fertilizer": "युरिया, डीएपी (सुयोग्य प्रमाणात)",
+        "production": "कोकण आणि पूर्व विदर्भात प्रमुख पीक.",
+        "image": "https://images.pexels.com/photos/2589457/pexels-photo-2589457.jpeg?cs=srgb&dl=pexels-sergei-a-2589457.jpg&fm=jpg"
+    },
+    {
+        "name": "गहू",
+        "duration": "११०-१३० दिवस",
+        "water": "मध्यम पाणी (४-५ पाळ्या)",
+        "fertilizer": "नत्र, स्फुरद, पालाश",
+        "production": "रब्बी हंगामातील प्रमुख पीक.",
+        "image": "https://images.pexels.com/photos/106162/wheat-wheat-spike-wheat-field-cornfield-106162.jpeg?auto=compress&cs=tinysrgb&dpr=3&h=750&w=1260"
+    },
+    {
+        "name": "ऊस",
+        "duration": "१२-१८ महिने",
+        "water": "अत्यंत जास्त (ठिबक सिंचन उत्तम)",
+        "fertilizer": "शेणखत, रासायनिक खते",
+        "production": "पश्चिम महाराष्ट्रात मोठ्या प्रमाणावर.",
+        "image": "https://wealthresult.com/wp-content/uploads/2017/09/Sugercane-Farming-in-Nigeria.jpg"
+    },
+    {
+        "name": "कापूस",
+        "duration": "१५०-१६० दिवस",
+        "water": "मध्यम/कमी",
+        "fertilizer": "कापूस विशेष खते",
+        "production": "विदर्भ, मराठवाड्यात नगदी पीक.",
+        "image": "https://agrosiaa.com/uploads/userdata/crop_images/kapus-kapas/kapus-kapas_cover_image.png"
+    },
+    {
+        "name": "नारळ",
+        "duration": "दीर्घकालीन (५+ वर्षे)",
+        "water": "नियमित पाणी",
+        "fertilizer": "सेंद्रिय खते, मीठ",
+        "production": "कोकण किनारपट्टी भागात.",
+        "image": "https://static1.bigstockphoto.com/4/6/3/large1500/364275349.jpg"
+    }
+]
